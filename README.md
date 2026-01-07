@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hallo, ich bin Christian 👋
 
-<!--
-**WolffChristian/WolffChristian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich bin angehender **Data Analyst** aus Deutschland.
+Aktuell fokussiere ich mich auf Datenverarbeitung und Visualisierung.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+* **Sprachen:** Python, SQL
+* **Analyse:** Excel, Pandas
+* **Visualisierung:** Power BI / Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Woran ich gerade arbeite
+* Aufbau meines Portfolios
+* Vertiefung von SQL-Abfragen
+
+### 📫 Kontakt
+Erreichbar über [LinkedIn](https://www.linkedin.com/in/christian-wolff-0598a4276)
